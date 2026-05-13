@@ -15,11 +15,11 @@ public class UserService {
     private final ConcurrentHashMap<String, User> users = new ConcurrentHashMap<>();
 
     public UserService() {
-        users.put("1", new User("1", "John Doe", "john.doe@company.com"));
-        users.put("2", new User("2", "Jane Smith", "jane.smith@company.com"));
-        users.put("3", new User("3", "Bob Wilson", "bob.wilson@company.com"));
-        users.put("4", new User("4", "Alice Johnson", "alice.johnson@company.com"));
-        users.put("5", new User("5", "Charlie Brown", "charlie.brown@company.com"));
+        users.put("1", new User("1", "John Doe", "john.doe@company.com", "+1-555-0101"));
+        users.put("2", new User("2", "Jane Smith", "jane.smith@company.com", "+1-555-0102"));
+        users.put("3", new User("3", "Bob Wilson", "bob.wilson@company.com", "+1-555-0103"));
+        users.put("4", new User("4", "Alice Johnson", "alice.johnson@company.com", "+1-555-0104"));
+        users.put("5", new User("5", "Charlie Brown", "charlie.brown@company.com", "+1-555-0105"));
     }
 
     public List<User> getAllUsers() {
