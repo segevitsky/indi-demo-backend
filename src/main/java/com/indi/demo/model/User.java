@@ -5,6 +5,7 @@ public class User {
     private String name;
     private String email;
     private String phoneNumber;
+    private String address;
 
     public User() {
     }
@@ -46,5 +47,13 @@ public class User {
 
     public void setPhoneNumber(String phoneNumber) {
         this.phoneNumber = phoneNumber;
+    }
+
+    public String getAddress() {
+        return address;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
     }
 }
